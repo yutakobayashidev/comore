@@ -30,7 +30,7 @@
     "prepare": "lefthook install"
   },
   "dependencies": {
-    "@hookform/resolvers": "5.1.1",
+    "@hookform/resolvers": "7.0.12",
     "@oslojs/crypto": "1.0.1",
     "@oslojs/encoding": "1.1.0",
     "@pilcrowjs/object-parser": "0.0.4",
